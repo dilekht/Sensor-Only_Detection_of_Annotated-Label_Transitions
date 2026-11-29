@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below. Once a Zenodo DOI is registered, add the DOI to this file and cite the archived release."
+title: "ARAS annotated-label transition evaluation: code and aggregate results"
+type: software
+abstract: >-
+  Analysis scripts and curated aggregate results for evaluating sensor-only
+  detection of resident-specific annotated-label transitions in the ARAS
+  multi-resident smart-home dataset. The project distinguishes annotated-label
+  transitions from independently verified physical activity boundaries.
+repository-code: "https://github.com/dilekht/Sensor-Only_Detection_of_Annotated-Label_Transitions"
+keywords:
+  - ARAS dataset
+  - smart homes
+  - multi-resident activity recognition
+  - annotated-label transitions
+  - event detection
+  - reproducibility
+authors:
+  - family-names: "Dilekh"
+    given-names: "Tahar"
+    affiliation: "LAMIE Laboratory, Computer Science Department, University of Batna 2, Batna, Algeria"
+    orcid: "https://orcid.org/0000-0003-3770-8603"
+  - family-names: "Mokeddem"
+    given-names: "Ayoub"
+    affiliation: "Computer Science Department, University of Batna 2, Batna, Algeria"
+    orcid: "https://orcid.org/0000-0003-1702-4036"
