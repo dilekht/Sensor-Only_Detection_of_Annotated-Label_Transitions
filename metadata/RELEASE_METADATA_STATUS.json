@@ -1,0 +1,28 @@
+{
+  "repository_url_supplied_by_authors": "https://github.com/dilekht/Sensor-Only_Detection_of_Annotated-Label_Transitions",
+  "remote_repository_inspected_or_modified_in_this_session": false,
+  "author_metadata": [
+    {
+      "given_names": "Tahar",
+      "family_names": "Dilekh",
+      "affiliation": "LAMIE Laboratory, Computer Science Department, University of Batna 2, Batna, Algeria",
+      "orcid": "0000-0003-3770-8603",
+      "orcid_checksum_valid": true
+    },
+    {
+      "given_names": "Ayoub",
+      "family_names": "Mokeddem",
+      "affiliation": "Computer Science Department, University of Batna 2, Batna, Algeria",
+      "orcid": "0000-0003-1702-4036",
+      "orcid_checksum_valid": true
+    }
+  ],
+  "author_order_source": "User-supplied order in conversation",
+  "corresponding_author": "not supplied",
+  "citation_file": "CITATION.cff",
+  "zenodo_json": "not included; Zenodo documentation says .zenodo.json overrides CITATION.cff when both exist",
+  "software_license": "not selected or authorized; LICENSE file intentionally absent",
+  "doi": "not registered",
+  "data_redistribution_permission": "not confirmed for derived aggregate results",
+  "status": "metadata prepared locally; remote GitHub push and Zenodo publication not performed"
+}
