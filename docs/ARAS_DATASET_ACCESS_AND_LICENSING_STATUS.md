@@ -20,11 +20,28 @@ Consequently:
 3. The responsible author should confirm permitted research use, citation requirements, consent/ethics conditions, and any redistribution restrictions with the provider before journal submission or public release.
 4. The fact that another research group can access or use ARAS does not by itself establish a redistribution licence.
 
-## What remains to be confirmed
+## ARAS Dataset Permission and Redistribution Conditions
 
-- Whether access is granted under a written dataset licence or individual request terms.
-- Whether secondary analysis for this project is within the permitted scope.
-- Whether derived files, selected event windows, figures, or transformed data may be redistributed.
-- Any required attribution, acknowledgement, consent, and institutional ethics statements.
+Written confirmation was received on 1 December 2026 from Hande Alemdar regarding the public distribution of research materials derived from the ARAS dataset.
 
-This project makes no claim that these points have been resolved.
+The confirmation permits:
+- Publication of aggregate statistical results derived from ARAS.
+- Distribution of independently developed analysis scripts under the MIT License.
+
+The permission is conditional on not redistributing, directly or indirectly:
+- The original ARAS dataset.
+- Raw recordings.
+- Individual sensor traces.
+- Event-level records.
+
+The MIT License applies exclusively to independently developed code. It does not apply to the original ARAS dataset, and this repository does not modify the dataset's original licensing conditions.
+
+No original ARAS recordings or event-level records are included in this repository.
+
+The original ARAS publication must be cited in the research article, repository, and Zenodo record.
+
+Original publication:
+H. Alemdar et al., "ARAS Human Activity Datasets in Multiple Homes with Multiple Residents,"
+7th International Conference on Pervasive Computing Technologies for Healthcare,
+2013, pp. 232–235.
+https://doi.org/10.4108/ICST.PERVASIVEHEALTH.2013.252120
