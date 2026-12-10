@@ -35,6 +35,29 @@ The experimental organization uses chronological partitions:
 
 The original ARAS recordings are not included in this repository. Researchers must obtain the dataset through its official access process and comply with the provider's applicable terms.
 
+## ARAS dataset attribution and redistribution notice
+
+This research uses the **ARAS Human Activity Dataset**. We acknowledge the original dataset authors for making the dataset available for research.
+
+**Original dataset publication:**
+
+H. Alemdar et al., "ARAS Human Activity Datasets in Multiple Homes with Multiple Residents," *7th International Conference on Pervasive Computing Technologies for Healthcare*, 2013, pp. 232–235.
+
+DOI: https://doi.org/10.4108/ICST.PERVASIVEHEALTH.2013.252120
+
+Written confirmation received from Hande Alemdar on **1 December 2026** states that there is no objection to publicly distributing aggregate statistical results derived from ARAS and independently developed analysis scripts under the MIT License, subject to the following restrictions:
+
+- The original ARAS dataset and raw recordings must not be redistributed.
+- Individual sensor traces and event-level records must not be redistributed, directly or indirectly.
+- The MIT License applies exclusively to independently developed source code in this repository.
+- The MIT License does not apply to the original ARAS dataset and does not grant a separate reuse license for the aggregate results.
+
+No original ARAS recordings, individual sensor traces, or event-level records are included in this repository.
+
+Users seeking access to the original dataset must obtain it through the official ARAS access channels and comply with the applicable dataset terms and conditions.
+
+Official ARAS project page: https://www.cmpe.boun.edu.tr/aras/
+
 ## Experimental analysis
 
 The research includes a sequence of analyses covering:
@@ -65,14 +88,14 @@ The direct binary transition detector does not itself predict activity-pair labe
 
 ## Repository contents
 
-The repository is intended to contain:
+The repository contains:
 
 - `scripts/` — analysis and experiment scripts.
 - `results/` — selected aggregate result summaries.
 - `docs/` — experiment protocols and methodological documentation.
 - `metadata/` — manifests and release metadata.
 - `CITATION.cff` — citation information.
-- `LICENSE.md` — software licence.
+- `LICENSE.md` — software license.
 
 The contents of each directory should be checked against the published release before relying on a particular experiment or result.
 
@@ -110,22 +133,23 @@ ORCID: [0000-0003-3770-8603](https://orcid.org/0000-0003-3770-8603)
 Computer Science Department, University of Batna 2, Batna, Algeria  
 ORCID: [0000-0003-1702-4036](https://orcid.org/0000-0003-1702-4036)
 
-## Software licence
+## Software license
 
-The software code covered by the repository's MIT licence is distributed under the terms stated in `LICENSE.md`.
+The independently developed source code in this repository is distributed under the MIT License, as stated in `LICENSE.md`.
 
-This licence does not grant rights to the original ARAS dataset or other third-party materials.
+**The MIT License applies exclusively to our independently developed code.** It does not apply to the original ARAS dataset, third-party materials, or the aggregate results derived from ARAS. No separate reuse license for the aggregate results is granted by the permission described above.
 
 ## Citation
 
-Please cite the associated research publication when available.
+Please cite the original ARAS dataset publication when using the dataset:
+
+H. Alemdar et al., "ARAS Human Activity Datasets in Multiple Homes with Multiple Residents," *7th International Conference on Pervasive Computing Technologies for Healthcare*, 2013, pp. 232–235.  
+https://doi.org/10.4108/ICST.PERVASIVEHEALTH.2013.252120
+
+Please also cite the associated research publication when available.
 
 Repository citation metadata is provided in `CITATION.cff`. A version-specific DOI will be added after the first approved Zenodo archive has been published.
 
-## Acknowledgement
-
-We acknowledge the creators of the ARAS dataset for making multi-resident smart-home sensor and activity annotation data available for research.
-
 ## Repository
 
-[https://github.com/dilekht/Sensor-Only_Detection_of_Annotated-Label_Transitions](https://github.com/dilekht/Sensor-Only_Detection_of_Annotated-Label_Transitions)
+https://github.com/dilekht/Sensor-Only_Detection_of_Annotated-Label_Transitions
