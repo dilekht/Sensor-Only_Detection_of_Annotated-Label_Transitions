@@ -1,6 +1,6 @@
 # ARAS dataset access and licensing status
 
-**Checked: 28 November 2026.** This note records what was visible on the original dataset provider pages at the time of checking. It is not legal advice and does not replace written permission from the data provider.
+**Access pages checked: 28 November 2026; written confirmation received: 1 December 2026.** This note records what was visible on the original dataset provider pages at the time of checking. It is not legal advice and does not replace written permission from the data provider.
 
 ## Official access route
 
@@ -17,14 +17,14 @@ Consequently:
 
 1. Raw `DAY_*.txt` files are not included in this bundle.
 2. Do not re-host or redistribute raw dataset files unless the provider's applicable terms or written permission expressly allow it.
-3. The responsible author should confirm permitted research use, citation requirements, consent/ethics conditions, and any redistribution restrictions with the provider before journal submission or public release.
+3. Written confirmation received from Hande Alemdar on 1 December 2026 states that there is no objection to publishing aggregate statistical results derived from ARAS or distributing independently developed analysis scripts under the MIT License, subject to the restrictions documented below. This confirmation does not address separate institutional ethics or consent requirements.
 4. The fact that another research group can access or use ARAS does not by itself establish a redistribution licence.
 
 ## ARAS Dataset Permission and Redistribution Conditions
 
 Written confirmation was received on 1 December 2026 from Hande Alemdar regarding the public distribution of research materials derived from the ARAS dataset.
 
-The confirmation permits:
+The confirmation states that there is no objection to:
 - Publication of aggregate statistical results derived from ARAS.
 - Distribution of independently developed analysis scripts under the MIT License.
 
