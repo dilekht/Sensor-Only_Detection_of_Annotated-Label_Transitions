@@ -1,1 +1,28 @@
-
+{
+  "repository_url_supplied_by_authors": "https://github.com/dilekht/Sensor-Only_Detection_of_Annotated-Label_Transitions",
+  "remote_repository_inspected_or_modified_in_this_session": true,
+  "author_metadata": [
+    {
+      "given_names": "Tahar",
+      "family_names": "Dilekh",
+      "affiliation": "LAMIE Laboratory, Computer Science Department, University of Batna 2, Batna, Algeria",
+      "orcid": "0000-0003-3770-8603",
+      "orcid_checksum_valid": true
+    },
+    {
+      "given_names": "Ayoub",
+      "family_names": "Mokeddem",
+      "affiliation": "Computer Science Department, University of Batna 2, Batna, Algeria",
+      "orcid": "0000-0003-1702-4036",
+      "orcid_checksum_valid": true
+    }
+  ],
+  "author_order_source": "User-supplied order in conversation",
+  "corresponding_author": "not supplied",
+  "citation_file": "CITATION.cff",
+  "zenodo_json": "not included; CITATION.cff is used for GitHub release metadata unless .zenodo.json is added",
+  "software_license": "MIT License applies exclusively to independently developed code in scripts/. It does not apply to the original ARAS dataset or aggregate results.",
+  "doi": "not registered",
+  "publication_permission_status": "Written confirmation received on 2026-12-01 from Hande Alemdar: no objection to publicly distributing aggregate statistical results derived from ARAS and independently developed analysis scripts under the MIT License, provided that the original ARAS dataset, raw recordings, individual sensor traces, and event-level records are not redistributed, directly or indirectly. The MIT License applies exclusively to independently developed code and does not apply to the ARAS dataset or aggregate results.",
+  "status": "Repository files committed to GitHub; GitHub release and Zenodo archival publication have not yet been created."
+}
