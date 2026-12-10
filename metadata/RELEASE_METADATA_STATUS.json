@@ -23,6 +23,6 @@
   "zenodo_json": "not included; Zenodo documentation says .zenodo.json overrides CITATION.cff when both exist",
   "software_license": "MIT License applies exclusively to independently developed code. It does not apply to the original ARAS dataset or aggregate results.",
   "doi": "not registered",
-  "publication_permission_status": "Written confirmation received on 2026-12-01 from Hande Alemdar: no objection to publicly distributing aggregate statistical results derived from ARAS and independently developed analysis scripts under the MIT License, provided that the original ARAS dataset, raw recordings, individual sensor traces, and event-level records are not redistributed, directly or indirectly. The MIT License applies exclusively to independently developed code and does not apply to the ARAS dataset or aggregate results."
+  "publication_permission_status": "Written confirmation received on 2026-12-01 from Hande Alemdar: no objection to publicly distributing aggregate statistical results derived from ARAS and independently developed analysis scripts under the MIT License, provided that the original ARAS dataset, raw recordings, individual sensor traces, and event-level records are not redistributed, directly or indirectly. The MIT License applies exclusively to independently developed code and does not apply to the ARAS dataset or aggregate results.",
   "status": "Repository files committed to GitHub; GitHub release and Zenodo archival publication have not yet been created."
 }
